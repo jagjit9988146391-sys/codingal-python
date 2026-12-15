@@ -1,0 +1,5 @@
+print("welcome to the world of programing")
+print (4)
+print ("hello \n avneet")
+print("welcome to ", end="*")
+print("hello", 5)

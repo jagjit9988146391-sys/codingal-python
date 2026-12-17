@@ -12,5 +12,5 @@ print("\nHello",name,"\nwelcomr to codingal")
 import keyword
 print ("python keyword are...\n")
 print(keyword.kwlist)
-'''[span_0](start_span)[span_0](end_span)
+
 

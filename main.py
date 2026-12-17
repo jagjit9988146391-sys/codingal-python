@@ -1,5 +1,16 @@
-print("welcome to the world of programing")
-print (4)
-print ("hello \n avneet")
-print("welcome to ", end="*")
-print("hello", 5)
+x = 5
+y = "john"
+print(x)
+print(y)
+
+codingal = "codingal" 
+print (codingal)
+
+name = input("enter your name;")
+print("\nHello",name,"\nwelcomr to codingal")
+
+import keyword
+print ("python keyword are...\n")
+print(keyword.kwlist)
+'''[span_0](start_span)[span_0](end_span)
+
